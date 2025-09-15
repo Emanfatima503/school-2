@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Website</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: white;
+      color: black;
+    }
+    header {
+      background: pink;
+      padding: 50px;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border: 2px solid pink;
+      border-radius: 10px;
+      padding: 20px;
+      width: 250px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .contact-form {
+      max-width: 500px;
+      margin: auto;
+      text-align: left;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .contact-form button {
+      background: pink;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+    }
+    footer {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  
+</head>
+<body>
+  <header>
+    <h1>Welcome to ABC School</h1>
+    <p>A Place to Learn and Grow</p>
+  </header>
+
+  <section data-aos="fade-up">
+    <h2>About Our School</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>We are provding education with a modern environment.
+           Our mission is to provide high-quality education that empowers students to reach their full potential.
+            We aim to create a learning environment that promotes curiosity, creativity, critical thinking, and compassion.
+             By integrating modern teaching methods with strong values,
+              we prepare our students to become responsible, confident, and successful individuals in society.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>Our vision is to become a leading institution that shapes future leaders through excellence in education and character building.
+            We envision a school where students are equipped with 21st-century skills, global awareness,
+             and a strong sense of ethics. By fostering innovation, inclusivity, and lifelong learning, 
+             we aim to inspire every student to make a positive impact on the world.</p>
+      </div>
+      <div class="card">
+        <h3>Our Staff</h3>
+        <p>Our dedicated staff is the heart of our school.
+           We have a team of highly qualified, experienced, and passionate educators who are committed to student success. 
+           Each teacher brings unique strengths and modern teaching strategies to the classroom, 
+           ensuring that every child receives personalized attention and guidance. 
+  Our staff not only teaches academic content but also mentors students in values, discipline, and personal growth.</p>
+      </div>
+      <div class="card">
+        <h3>Facilities</h3>
+        <p>ABC School offers a range of modern facilities to support students' academic and personal development.
+     Our campus includes well-equipped classrooms, a computer lab, a science lab, a library, and a sports ground.
+   We also provide extracurricular activities, art and music programs, and a safe, clean environment to ensure a well-rounded educational experience.
+             Every facility is designed to promote active learning, creativity, and student well-being</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-aos="zoom-in">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="./schl.imge.png" alt="School Image 1" />
+      <img src="/image2.png" alt="School Image 2" />
+      <img src="./image3.png" alt="School Image 3" />
+      <!-- <img src="" alt="School Image 4" /> -->
+    </div>
+  </section>
+
+  <section data-aos="fade-up">
+    <h2>Contact Us</h2>
+    <div class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ABC School. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
+
+</body>
+</html>
